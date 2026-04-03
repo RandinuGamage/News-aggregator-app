@@ -1,0 +1,302 @@
+[
+    {
+        "title": "Some Things Just Take Time",
+        "url": "https://lucumr.pocoo.org/2026/3/20/some-things-just-take-time/",
+        "source": "HackerNews"
+    },
+    {
+        "title": "pocoo.org",
+        "url": "from?site=pocoo.org",
+        "source": "HackerNews"
+    },
+    {
+        "title": "Grafeo \u2013 A fast, lean, embeddable graph database built in Rust",
+        "url": "https://grafeo.dev/",
+        "source": "HackerNews"
+    },
+    {
+        "title": "grafeo.dev",
+        "url": "from?site=grafeo.dev",
+        "source": "HackerNews"
+    },
+    {
+        "title": "Passengers who refuse to use headphones can now be kicked off United flights",
+        "url": "https://www.cnn.com/2026/03/21/travel/travel-news-happiest-countries",
+        "source": "HackerNews"
+    },
+    {
+        "title": "cnn.com",
+        "url": "from?site=cnn.com",
+        "source": "HackerNews"
+    },
+    {
+        "title": "OpenCode \u2013 Open source AI coding agent",
+        "url": "https://opencode.ai/",
+        "source": "HackerNews"
+    },
+    {
+        "title": "opencode.ai",
+        "url": "from?site=opencode.ai",
+        "source": "HackerNews"
+    },
+    {
+        "title": "Invisalign Became the Biggest User of 3D Printers",
+        "url": "https://www.wired.com/story/how-invisalign-became-the-worlds-biggest-3d-printing-company/",
+        "source": "HackerNews"
+    },
+    {
+        "title": "wired.com",
+        "url": "from?site=wired.com",
+        "source": "HackerNews"
+    },
+    {
+        "title": "ZJIT removes redundant object loads and stores",
+        "url": "https://railsatscale.com/2026-03-18-how-zjit-removes-redundant-object-loads-and-stores/",
+        "source": "HackerNews"
+    },
+    {
+        "title": "railsatscale.com",
+        "url": "from?site=railsatscale.com",
+        "source": "HackerNews"
+    },
+    {
+        "title": "404 Deno CEO not found",
+        "url": "https://dbushell.com/2026/03/20/denos-decline-and-layoffs/",
+        "source": "HackerNews"
+    },
+    {
+        "title": "dbushell.com",
+        "url": "from?site=dbushell.com",
+        "source": "HackerNews"
+    },
+    {
+        "title": "Meta's Omnilingual MT for 1,600 Languages",
+        "url": "https://ai.meta.com/research/publications/omnilingual-mt-machine-translation-for-1600-languages/?_fb_noscript=1",
+        "source": "HackerNews"
+    },
+    {
+        "title": "meta.com",
+        "url": "from?site=meta.com",
+        "source": "HackerNews"
+    },
+    {
+        "title": "Thinking Fast, Slow, and Artificial: How AI Is Reshaping Human Reasoning",
+        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6097646",
+        "source": "HackerNews"
+    },
+    {
+        "title": "ssrn.com",
+        "url": "from?site=ssrn.com",
+        "source": "HackerNews"
+    },
+    {
+        "title": "Ubuntu 26.04 Ends 46 Years of Silent sudo Passwords",
+        "url": "https://pbxscience.com/ubuntu-26-04-ends-46-years-of-silent-sudo-passwords/",
+        "source": "HackerNews"
+    },
+    {
+        "title": "pbxscience.com",
+        "url": "from?site=pbxscience.com",
+        "source": "HackerNews"
+    },
+    {
+        "title": "Books of the Century by Le Monde",
+        "url": "https://standardebooks.org/collections/le-mondes-100-books-of-the-century",
+        "source": "HackerNews"
+    },
+    {
+        "title": "standardebooks.org",
+        "url": "from?site=standardebooks.org",
+        "source": "HackerNews"
+    },
+    {
+        "title": "Mamba-3",
+        "url": "https://www.together.ai/blog/mamba-3",
+        "source": "HackerNews"
+    },
+    {
+        "title": "together.ai",
+        "url": "from?site=together.ai",
+        "source": "HackerNews"
+    },
+    {
+        "title": "A Japanese glossary of chopsticks faux pas (2022)",
+        "url": "https://www.nippon.com/en/japan-data/h01362/",
+        "source": "HackerNews"
+    },
+    {
+        "title": "nippon.com",
+        "url": "from?site=nippon.com",
+        "source": "HackerNews"
+    },
+    {
+        "title": "Blocking Internet Archive Won't Stop AI, but Will Erase Web's Historical Record",
+        "url": "https://www.eff.org/deeplinks/2026/03/blocking-internet-archive-wont-stop-ai-it-will-erase-webs-historical-record",
+        "source": "HackerNews"
+    },
+    {
+        "title": "eff.org",
+        "url": "from?site=eff.org",
+        "source": "HackerNews"
+    },
+    {
+        "title": "FFmpeg 101 (2024)",
+        "url": "https://blogs.igalia.com/llepage/ffmpeg-101/",
+        "source": "HackerNews"
+    },
+    {
+        "title": "igalia.com",
+        "url": "from?site=igalia.com",
+        "source": "HackerNews"
+    },
+    {
+        "title": "Senior European journalist suspended over AI-generated quotes",
+        "url": "https://www.theguardian.com/technology/2026/mar/20/mediahuis-suspends-senior-journalist-over-ai-generated-quotes",
+        "source": "HackerNews"
+    },
+    {
+        "title": "theguardian.com",
+        "url": "from?site=theguardian.com",
+        "source": "HackerNews"
+    },
+    {
+        "title": "Molly guard in reverse",
+        "url": "https://unsung.aresluna.org/molly-guard-in-reverse/",
+        "source": "HackerNews"
+    },
+    {
+        "title": "aresluna.org",
+        "url": "from?site=aresluna.org",
+        "source": "HackerNews"
+    },
+    {
+        "title": "I Built a Spy Satellite Simulator in a Browser. Here's What I Learned",
+        "url": "https://www.spatialintelligence.ai/p/i-built-a-spy-satellite-simulator",
+        "source": "HackerNews"
+    },
+    {
+        "title": "spatialintelligence.ai",
+        "url": "from?site=spatialintelligence.ai",
+        "source": "HackerNews"
+    },
+    {
+        "title": "Show HN: Joonote \u2013 A note-taking app on your lock screen and notification panel",
+        "url": "https://joonote.com/",
+        "source": "HackerNews"
+    },
+    {
+        "title": "joonote.com",
+        "url": "from?site=joonote.com",
+        "source": "HackerNews"
+    },
+    {
+        "title": "Fujifilm X RAW STUDIO webapp clone",
+        "url": "https://github.com/eggricesoy/filmkit",
+        "source": "HackerNews"
+    },
+    {
+        "title": "github.com/eggricesoy",
+        "url": "from?site=github.com/eggricesoy",
+        "source": "HackerNews"
+    },
+    {
+        "title": "Iran launched unsuccessful attack on UK's Diego Garcia",
+        "url": "https://www.bbc.com/news/articles/c5yljdgwppzo",
+        "source": "HackerNews"
+    },
+    {
+        "title": "bbc.com",
+        "url": "from?site=bbc.com",
+        "source": "HackerNews"
+    },
+    {
+        "title": "How we give every user SQL access to a shared ClickHouse cluster",
+        "url": "https://trigger.dev/blog/how-trql-works",
+        "source": "HackerNews"
+    },
+    {
+        "title": "trigger.dev",
+        "url": "from?site=trigger.dev",
+        "source": "HackerNews"
+    },
+    {
+        "title": "Ghostling",
+        "url": "https://github.com/ghostty-org/ghostling",
+        "source": "HackerNews"
+    },
+    {
+        "title": "github.com/ghostty-org",
+        "url": "from?site=github.com/ghostty-org",
+        "source": "HackerNews"
+    },
+    {
+        "title": "An industrial piping contractor on Claude Code [video]",
+        "url": "https://twitter.com/toddsaunders/status/2034243420147859716",
+        "source": "HackerNews"
+    },
+    {
+        "title": "twitter.com/toddsaunders",
+        "url": "from?site=twitter.com/toddsaunders",
+        "source": "HackerNews"
+    },
+    {
+        "title": "Linux Applications Programming by Example: The Fundamental APIs (2nd Edition)",
+        "url": "https://github.com/arnoldrobbins/LinuxByExample-2e",
+        "source": "HackerNews"
+    },
+    {
+        "title": "github.com/arnoldrobbins",
+        "url": "from?site=github.com/arnoldrobbins",
+        "source": "HackerNews"
+    },
+    {
+        "title": "The worst volume control UI in the world (2017)",
+        "url": "https://uxdesign.cc/the-worst-volume-control-ui-in-the-world-60713dc86950",
+        "source": "HackerNews"
+    },
+    {
+        "title": "uxdesign.cc",
+        "url": "from?site=uxdesign.cc",
+        "source": "HackerNews"
+    },
+    {
+        "title": "Attention Residuals",
+        "url": "https://github.com/MoonshotAI/Attention-Residuals",
+        "source": "HackerNews"
+    },
+    {
+        "title": "github.com/moonshotai",
+        "url": "from?site=github.com/moonshotai",
+        "source": "HackerNews"
+    },
+    {
+        "title": "The Story of Marina Abramovic and Ulay (2020)",
+        "url": "https://www.sydney-yaeko.com/artsandculture/marina-and-ulay",
+        "source": "HackerNews"
+    },
+    {
+        "title": "sydney-yaeko.com",
+        "url": "from?site=sydney-yaeko.com",
+        "source": "HackerNews"
+    },
+    {
+        "title": "We rewrote our Rust WASM parser in TypeScript and it got faster",
+        "url": "https://www.openui.com/blog/rust-wasm-parser",
+        "source": "HackerNews"
+    },
+    {
+        "title": "openui.com",
+        "url": "from?site=openui.com",
+        "source": "HackerNews"
+    },
+    {
+        "title": "Padel Chess \u2013 tactical simulator for padel",
+        "url": "https://www.padelchess.me/",
+        "source": "HackerNews"
+    },
+    {
+        "title": "padelchess.me",
+        "url": "from?site=padelchess.me",
+        "source": "HackerNews"
+    }
+]

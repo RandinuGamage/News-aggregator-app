@@ -77,7 +77,7 @@ sources = [
 # Scraping Function
 # --------------------
 def scrape_news():
-    print("\n🚀 Starting scraping...")
+    print("\n Starting scraping...")
 
     for source in sources:
         print(f"🔹 Processing {source['name']}...")
@@ -114,7 +114,7 @@ def scrape_news():
 
                     collection.insert_one(article)
 
-                print(f"✅ RSS done for {source['name']}")
+                print(f"RSS done for {source['name']}")
 
             # -------- HTML SOURCES --------
             else:
@@ -150,10 +150,10 @@ def scrape_news():
 
                     collection.insert_one(article)
 
-                print(f"✅ HTML done for {source['name']}")
+                print(f" HTML done for {source['name']}")
 
         except Exception as e:
-            print(f"❌ Error with {source['name']}: {e}")
+            print(f"Error with {source['name']}: {e}")
 
     print("🎉 Scraping completed!")
 
@@ -164,5 +164,5 @@ def scrape_news():
 if __name__ == "__main__":
     while True:
         scrape_news()
-        print("⏳ Waiting 10 minutes...\n")
+        print(" Waiting 10 minutes...\n")
         time.sleep(600)  # 600 seconds = 10 minutes

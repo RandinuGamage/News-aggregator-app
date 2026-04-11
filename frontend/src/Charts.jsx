@@ -4,82 +4,150 @@ import {
   Cell,
   Tooltip,
   Legend,
-  ResponsiveContainer
+  ResponsiveContainer,
+  LineChart,
+  Line,
+  XAxis,
+  YAxis,
+  CartesianGrid,
+  BarChart,
+  Bar
 } from "recharts";
 
 export default function Chart({ articles }) {
 
-  // Count categories
+  // ---------------------------
+  // 1. CATEGORY DISTRIBUTION
+  // ---------------------------
   const categoryCount = {};
-  articles.forEach((article) => {
-    const category = article.category || "Other";
-    categoryCount[category] = (categoryCount[category] || 0) + 1;
+
+  articles.forEach((a) => {
+    const cat = a.category || "Other";
+    categoryCount[cat] = (categoryCount[cat] || 0) + 1;
   });
 
-  // Convert to chart data
-  const data = Object.keys(categoryCount).map((key) => ({
+  const pieData = Object.keys(categoryCount).map((key) => ({
     name: key,
     value: categoryCount[key],
   }));
 
-  // Premium color palette
+  // ---------------------------
+  // 2. TREND OVER TIME
+  // ---------------------------
+  const trendMap = {};
+
+  articles.forEach((a) => {
+    const date = new Date(a.scraped_at).toLocaleDateString();
+
+    if (!trendMap[date]) {
+      trendMap[date] = 0;
+    }
+
+    trendMap[date]++;
+  });
+
+  const trendData = Object.keys(trendMap).map((date) => ({
+    date,
+    count: trendMap[date],
+  }));
+
+  // ---------------------------
+  // 3. TOP SOURCES
+  // ---------------------------
+  const sourceCount = {};
+
+  articles.forEach((a) => {
+    const src = a.source || "Unknown";
+    sourceCount[src] = (sourceCount[src] || 0) + 1;
+  });
+
+  const sourceData = Object.keys(sourceCount)
+    .map((key) => ({
+      name: key,
+      value: sourceCount[key],
+    }))
+    .sort((a, b) => b.value - a.value)
+    .slice(0, 5); // top 5
+
   const COLORS = [
-    "#3b82f6", // blue
-    "#10b981", // green
-    "#f59e0b", // yellow
-    "#ef4444", // red
-    "#8b5cf6", // purple
-    "#14b8a6", // teal
+    "#3b82f6",
+    "#10b981",
+    "#f59e0b",
+    "#ef4444",
+    "#8b5cf6",
+    "#14b8a6",
   ];
 
   return (
-    <div className="bg-white dark:bg-gray-800 p-5 rounded-2xl shadow-sm mb-6 transition">
-      
-      {/* Title */}
-      <h2 className="text-lg md:text-xl font-semibold text-center mb-4 dark:text-white">
-        📊 Category Insights
-      </h2>
+    <div className="space-y-6">
 
-      {/* Chart Container */}
-      <div className="w-full h-65 flex justify-center">
-        <ResponsiveContainer width="100%" height="100%">
-          <PieChart>
-            
-            <Pie
-              data={data}
-              dataKey="value"
-              nameKey="name"
-              outerRadius="80%"
-              innerRadius="40%"   // donut style (premium look)
-              paddingAngle={3}
-            >
-              {data.map((entry, index) => (
-                <Cell
-                  key={`cell-${index}`}
-                  fill={COLORS[index % COLORS.length]}
-                />
-              ))}
-            </Pie>
+      {/* PIE CHART */}
+      <div className="bg-white dark:bg-gray-800 p-5 rounded-2xl shadow">
+        <h2 className="text-lg font-semibold text-center mb-4 dark:text-white">
+          📊 Category Distribution
+        </h2>
 
-            {/* Tooltip */}
-            <Tooltip
-              contentStyle={{
-                borderRadius: "10px",
-                border: "none",
-              }}
-            />
+        <div className="w-full h-64">
+          <ResponsiveContainer>
+            <PieChart>
+              <Pie
+                data={pieData}
+                dataKey="value"
+                nameKey="name"
+                innerRadius={50}
+                outerRadius={90}
+                paddingAngle={3}
+              >
+                {pieData.map((_, i) => (
+                  <Cell key={i} fill={COLORS[i % COLORS.length]} />
+                ))}
+              </Pie>
 
-            {/* Legend */}
-            <Legend
-              verticalAlign="bottom"
-              height={36}
-              wrapperStyle={{
-                fontSize: "12px",
-              }}
-            />
-          </PieChart>
-        </ResponsiveContainer>
+              <Tooltip />
+              <Legend />
+            </PieChart>
+          </ResponsiveContainer>
+        </div>
       </div>
+
+      {/* TREND LINE CHART */}
+      <div className="bg-white dark:bg-gray-800 p-5 rounded-2xl shadow">
+        <h2 className="text-lg font-semibold text-center mb-4 dark:text-white">
+          📈 News Trend (Live)
+        </h2>
+
+        <div className="w-full h-64">
+          <ResponsiveContainer>
+            <LineChart data={trendData}>
+              <CartesianGrid strokeDasharray="3 3" />
+              <XAxis dataKey="date" />
+              <YAxis />
+              <Tooltip />
+              <Line type="monotone" dataKey="count" stroke="#3b82f6" />
+            </LineChart>
+          </ResponsiveContainer>
+        </div>
+      </div>
+
+      {/* TOP SOURCES */}
+      <div className="bg-white dark:bg-gray-800 p-5 rounded-2xl shadow">
+        <h2 className="text-lg font-semibold text-center mb-4 dark:text-white">
+          🏆 Top Sources
+        </h2>
+
+        <div className="w-full h-64">
+          <ResponsiveContainer>
+            <BarChart data={sourceData}>
+              <CartesianGrid strokeDasharray="3 3" />
+              <XAxis dataKey="name" />
+              <YAxis />
+              <Tooltip />
+              <Bar dataKey="value" fill="#10b981" />
+            </BarChart>
+          </ResponsiveContainer>
+        </div>
+      </div>
+
     </div>
   );
 }

@@ -167,15 +167,31 @@ export default function App() {
           <div style={{ display: "flex", alignItems: "center", gap: 12, padding: "10px 0", flexWrap: "wrap" }}>
 
             {/* Logo */}
-            <div style={{ display: "flex", alignItems: "center", gap: 8, flexShrink: 0 }}>
-              <div style={{ width: 34, height: 34, borderRadius: 8, background: "linear-gradient(135deg,#1a73e8,#7b1fa2)", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 17 }}>📰</div>
-              <span style={{ fontFamily: "'Georgia',serif", fontSize: 20, fontWeight: 700, color: text1 }}>NewsPulse</span>
-              <span style={{ fontFamily: "sans-serif", fontSize: 10, color: text3, borderLeft: `1px solid ${border}`, paddingLeft: 8, letterSpacing: "0.06em", textTransform: "uppercase" }}>Sri Lanka</span>
-              <span style={{ display: "flex", alignItems: "center", gap: 4, fontFamily: "sans-serif", fontSize: 10, fontWeight: 700, color: "#c5221f", background: dark ? "#4a1c1a" : "#fce8e6", padding: "2px 7px", borderRadius: 10, marginLeft: 4 }}>
-                <span style={{ width: 6, height: 6, borderRadius: "50%", background: "#c5221f", display: "inline-block", animation: liveIndicator ? "np-pulse 0.4s ease-in-out 4" : "np-livepulse 2s ease-in-out infinite" }} />
-                LIVE
-              </span>
-            </div>
+                      <div style={{ display: "flex", alignItems: "center", gap: 8, flexShrink: 0 }}>
+                      <div style={{
+                          width: 34,
+                          height: 34,
+                          borderRadius: 8,
+                          background: "linear-gradient(135deg,#dbeafe,#ede9fe)",
+                          display: "flex",
+                          alignItems: "center",
+                          justifyContent: "center",
+                          fontSize: 17,
+                        }}
+                      >
+                        <img
+                          src="/699beb30-2731-4b9b-8f96-e2aebdcab190 (1).png"
+                          alt="NewsPulse logo"
+                          style={{ width: "75%", height: "75%", objectFit: "cover" }}
+                        />
+                      </div>
+                      <span style={{ fontFamily: "'Georgia',serif", fontSize: 20, fontWeight: 700, color: text1 }}>NewsPulse</span>
+                      <span style={{ fontFamily: "sans-serif", fontSize: 10, color: text3, borderLeft: `1px solid ${border}`, paddingLeft: 8, letterSpacing: "0.06em", textTransform: "uppercase" }}>Sri Lanka</span>
+                      <span style={{ display: "flex", alignItems: "center", gap: 4, fontFamily: "sans-serif", fontSize: 10, fontWeight: 700, color: "#c5221f", background: dark ? "#4a1c1a" : "#fce8e6", padding: "2px 7px", borderRadius: 10, marginLeft: 4 }}>
+                      <span style={{ width: 6, height: 6, borderRadius: "50%", background: "#c5221f", display: "inline-block", animation: liveIndicator ? "np-pulse 0.4s ease-in-out 4" : "np-livepulse 2s ease-in-out infinite" }} />
+                      LIVE
+                      </span>
+                      </div>
 
             {/* Search */}
             <div style={{
@@ -315,7 +331,7 @@ export default function App() {
       </main>
 
       <footer style={{ borderTop: `1px solid ${border}`, textAlign: "center", padding: "24px 16px", fontFamily: "sans-serif", fontSize: 12, color: text3, marginTop: 48 }}>
-        © {new Date().getFullYear()} NewsPulse · Sri Lanka Edition · Auto-refreshes every 60s
+        © {new Date().getFullYear()} NewsPulse · Sri Lanka · Auto-refreshes every 60s
       </footer>
 
       <style>{`
